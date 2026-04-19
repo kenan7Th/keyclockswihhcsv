@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Keycloak Tool</title>
+</head>
+<body>
+
+<h2>Import Users</h2>
+
+<form action="/import" method="post" enctype="multipart/form-data">
+    <input type="text" name="url" placeholder="Keycloak URL"/><br><br>
+    <input type="text" name="username" placeholder="Admin Username"/><br><br>
+    <input type="password" name="password" placeholder="Admin Password"/><br><br>
+    <input type="text" name="realm" placeholder="Realm"/><br><br>
+    <input type="file" name="file"/><br><br>
+
+    <button type="submit">Import Users</button>
+</form>
+
+<hr>
+
+<h2>Export Template</h2>
+
+<form action="/export" method="get">
+    <button type="submit">Export Template</button>
+</form>
+
+</body>
+</html>

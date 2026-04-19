@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: KeyclockswihhcsvApplication
+
+server:
+  port: 6700
+  servlet:
+    context-path: /api
+app:
+  keycloak:
+    auth-server-url: http://localhost:8080
+    realm: master
+    admin:
+      client-id: admin-cli
+
+      username: admin
+      password: admin
